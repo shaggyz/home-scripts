@@ -124,3 +124,14 @@ end, { desc = 'Convert current markdown file to PDF in ~/Downloads' })
 
 -- Map <leader>pf to run the :Md2Pdf command
 vim.keymap.set('n', '<leader>pf', ':Md2Pdf<CR>', { noremap = true, silent = true, desc = 'Convert MD to PDF' })
+
+-- Modelfile syntax
+
+vim.filetype.add({
+    filename = {
+        ['Modelfile'] = 'dockerfile',
+    },
+    pattern = {
+        ['.*Modelfile.*'] = 'dockerfile',
+    },
+})
