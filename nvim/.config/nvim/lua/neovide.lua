@@ -8,7 +8,7 @@ if jit and jit.os == "Linux" then
     vim.keymap.set('n', '<A-C-v>', '"+P')             -- Paste normal mode
     vim.keymap.set('v', '<A-C-v>', '"+P')             -- Paste visual mode
     vim.keymap.set('t', '<A-C-v>', '<C-\\><C-n>"+PA') -- Paste terminal mode
-    vim.keymap.set('i', '<A-C-v>', '<C-o>"+P')        -- Paste insert mode
+    vim.keymap.set('i', '<A-C-v>', '<C-r><C-o>+')     -- Paste insert mode
     vim.keymap.set('c', '<A-C-v>', '<C-R>+')          -- Paste command mode
     vim.keymap.set('v', '<A-C-c>', '"+y')             -- Copy
     -- Font
@@ -22,7 +22,7 @@ else
     vim.keymap.set('v', '<D-v>', '"+P')             -- Paste visual mode
     vim.keymap.set('t', '<D-v>', '<C-\\><C-n>"+PA') -- Paste terminal mode
     vim.keymap.set('c', '<D-v>', '<C-R>+')          -- Paste command mode
-    vim.keymap.set('i', '<D-v>', '<C-o>"+P')        -- Paste insert mode
+    vim.keymap.set('i', '<D-v>', '<C-r><C-o>+')     -- Paste insert mode
     -- Font
     vim.o.guifont = "JetBrainsMono Nerd Font:h12.5"
     -- brew install --cask font-jetbrains-mono-nerd-font
