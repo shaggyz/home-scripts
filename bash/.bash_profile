@@ -71,7 +71,7 @@ if [ `uname` == "Darwin" ]; then
     # Its bin must precede /usr/bin, or Apple's /usr/bin/java stub shadows it.
     export JAVA_HOME="$HB/opt/openjdk@17"
 
-    export PATH="$JAVA_HOME/bin:$HB/bin:$HB/opt/postgresql@16/bin:$HB/opt/util-linux/bin:$HB/opt/make/libexec/gnubin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$HB/opt/curl/bin:$HOME/.local/bin:$PATH"
+    export PATH="$JAVA_HOME/bin:$HB/bin:$HB/opt/postgresql@16/bin:$HB/opt/util-linux/bin:$HB/opt/make/libexec/gnubin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:$HB/opt/curl/bin:$HOME/.local/bin:$HOME/.omlx/bin:$PATH"
 
     # Fuck apple using zsh as default
     export BASH_SILENCE_DEPRECATION_WARNING=1
