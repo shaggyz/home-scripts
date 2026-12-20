@@ -141,6 +141,8 @@ require('lualine').setup {
         -- theme = 'iceberg_dark',
         -- theme = 'onedark',
         ignore_focus = { 'NvimTree' },
+        -- Default 16ms (60fps) polling timer keeps the CPU awake while idle
+        refresh = { refresh_time = 300 },
     },
     sections = {
         lualine_a = { 'mode' },
